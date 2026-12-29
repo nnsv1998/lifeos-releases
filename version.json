@@ -1,0 +1,13 @@
+{
+  "appVersion": "3.8.1",
+  "webBundleVersion": 34,
+  "nativeVersionCode": 34,
+  "updateKind": "native",
+  "releasedAt": "2026-12-29T16:25:00.000Z",
+  "apkReleaseUrl": "https://github.com/nnsv1998/lifeos-releases/releases/tag/latest-debug",
+  "releaseNotes": [
+    "Switched built-in public update feed and APK download links to the separate public nnsv1998/lifeos-releases repository (source code stays private)",
+    "Auto-migrated saved legacy private raw URLs to the public releases feed automatically",
+    "Added automated publishing to nnsv1998/lifeos-releases in GitHub Actions (when RELEASES_REPO_TOKEN is configured)"
+  ]
+}
