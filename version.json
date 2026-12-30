@@ -1,13 +1,14 @@
 {
-  "appVersion": "3.10.2",
-  "webBundleVersion": 38,
-  "nativeVersionCode": 38,
+  "appVersion": "3.11.0",
+  "webBundleVersion": 39,
+  "nativeVersionCode": 39,
   "updateKind": "native",
-  "releasedAt": "2026-12-30T14:26:00.000Z",
+  "releasedAt": "2026-12-30T14:35:00.000Z",
   "apkReleaseUrl": "https://github.com/nnsv1998/lifeos-releases/releases/tag/latest-debug",
+  "apkDownloadUrl": "https://github.com/nnsv1998/lifeos-releases/releases/download/latest-debug/lifeos-debug.apk",
   "releaseNotes": [
-    "Fixed Android in-place APK updates failing with App not installed by explicitly binding Gradle signingConfig to the cached persistent keystore",
-    "Includes all v3.10.1 Health Connect fixes (30-day history backfill, auto-sync on resume, local timezone matching)",
-    "Includes responsive mobile Notifications panel, What's New card, and Documents/LifeOS rolling auto-backup"
+    "Added in-app APK updater on Android: downloads the latest APK with a live progress bar right inside LifeOS and opens Android's native Update dialog without launching a browser",
+    "Fixed Android APK signing so consecutive releases share the exact same certificate",
+    "Includes v3.10.1 Health Connect 30-day backfill, auto-sync on resume, responsive mobile Notifications, What's New notes, and Documents/LifeOS rolling auto-backup"
   ]
 }
