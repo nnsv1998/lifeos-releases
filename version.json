@@ -1,13 +1,13 @@
 {
-  "appVersion": "3.10.0",
-  "webBundleVersion": 36,
-  "nativeVersionCode": 36,
+  "appVersion": "3.10.1",
+  "webBundleVersion": 37,
+  "nativeVersionCode": 37,
   "updateKind": "native",
-  "releasedAt": "2026-12-30T14:05:00.000Z",
+  "releasedAt": "2026-12-30T14:20:00.000Z",
   "apkReleaseUrl": "https://github.com/nnsv1998/lifeos-releases/releases/tag/latest-debug",
   "releaseNotes": [
-    "Fixed the Notifications panel on mobile so it fits neatly inside the screen with zero edge clipping",
-    "Added a What's New update card and Notification Centre summary with full release notes after every update",
-    "Added local rolling auto-backup to Documents/LifeOS on Android plus a reinstall backup detector & 1-tap restore banner (never uploads data to any cloud)"
+    "Fixed Health Connect not reading existing steps, workouts, sleep, or weight after granting permission (now backfills the last 30 days automatically on first sync, expired token, or manual refresh)",
+    "Health Connect now auto-detects permissions granted in Android settings and syncs immediately when you return to the app",
+    "Fixed UTC vs local timezone mismatch so early-morning steps and workouts always count toward today"
   ]
 }
