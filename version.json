@@ -1,14 +1,14 @@
 {
-  "appVersion": "3.11.0",
-  "webBundleVersion": 39,
-  "nativeVersionCode": 39,
+  "appVersion": "3.12.0",
+  "webBundleVersion": 40,
+  "nativeVersionCode": 40,
   "updateKind": "native",
-  "releasedAt": "2026-12-30T14:35:00.000Z",
+  "releasedAt": "2026-12-30T14:52:00.000Z",
   "apkReleaseUrl": "https://github.com/nnsv1998/lifeos-releases/releases/tag/latest-debug",
   "apkDownloadUrl": "https://github.com/nnsv1998/lifeos-releases/releases/download/latest-debug/lifeos-debug.apk",
   "releaseNotes": [
-    "Added in-app APK updater on Android: downloads the latest APK with a live progress bar right inside LifeOS and opens Android's native Update dialog without launching a browser",
-    "Fixed Android APK signing so consecutive releases share the exact same certificate",
-    "Includes v3.10.1 Health Connect 30-day backfill, auto-sync on resume, responsive mobile Notifications, What's New notes, and Documents/LifeOS rolling auto-backup"
+    "Restored all 6 original elemental companions (Emberclaw, Verdantaur, Voltbit, Tiderock, Cragpup, Luminelle) with the Choose (6) picker tab, animated portraits, 4 evolution stages, and 6 elemental auras",
+    "Removed the heavy 3D GLB viewer from the Companion page, shrinking the Android APK by ~24 MB for faster installs and smoother performance",
+    "Keeps all v3.11.0 in-app APK updater, Health Connect 30-day backfill, responsive Notifications, What's New notes, and Documents/LifeOS auto-backup features intact"
   ]
 }
